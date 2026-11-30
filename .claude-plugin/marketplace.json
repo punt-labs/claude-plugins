@@ -204,6 +204,28 @@
         "session",
         "mcp"
       ]
+    },
+    {
+      "name": "oo-ratchet",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/punt-labs/python-oo-ratchet.git",
+        "path": "plugin",
+        "ref": "v0.8.0"
+      },
+      "description": "Quality ratchets for Python packages — set up, check, advise and improve toward a goal: /oo-ratchet:setup, /oo-ratchet:check, /oo-ratchet:improve.",
+      "version": "0.8.0",
+      "author": {
+        "name": "Punt Labs",
+        "email": "hello@punt-labs.com"
+      },
+      "keywords": [
+        "python",
+        "quality",
+        "ratchet",
+        "architecture",
+        "coupling"
+      ]
     }
   ]
 }

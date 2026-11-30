@@ -128,6 +128,7 @@ it is internal team metadata that should never have shipped.
 | `biff` | [biff](https://github.com/punt-labs/biff) | UNIX-style team communication (`/who`, `/finger`, `/write`, `/read`) |
 | `ethos` | [ethos](https://github.com/punt-labs/ethos) | Identity binding for humans and AI agents |
 | `lux` | [lux](https://github.com/punt-labs/lux) | Visual output surface --- tables, charts, dashboards, and interactive elements |
+| `oo-ratchet` | [python-oo-ratchet](https://github.com/punt-labs/python-oo-ratchet) | Quality ratchets for Python packages: set up, check, advise and improve toward a goal |
 | `prfaq` | [prfaq](https://github.com/punt-labs/prfaq) | Amazon Working Backwards PR/FAQ process with LaTeX output |
 | `punt` | [punt-kit](https://github.com/punt-labs/punt-kit) | Standards enforcement and reconciliation |
 | `quarry` | [quarry](https://github.com/punt-labs/quarry) | Local semantic search with automagic knowledge capture |
