@@ -168,11 +168,10 @@ jobs:
             'notes.local'                           # *.local
             'settings.local.json'                   # *.local.*
             '.tmp/scratch'                          # .tmp/
-            '.punt-labs/ethos/identities/x.yaml'    # .punt-labs/
+            '.punt-labs/local/ethos/x.yaml'         # .punt-labs/local/
             '.vox/vox.md'                           # .vox/
             '.lux/lux.md'                           # .lux/
             '.biff'                                 # .biff
-            '.beads/config.yaml'                    # .beads/
             '.claude/agents/adb.md'                 # .claude/agents/
             'CLAUDE.md'                             # CLAUDE.md
             '.claude/settings.json'                 # .claude/settings.json
