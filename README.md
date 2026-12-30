@@ -131,6 +131,10 @@ it is internal team metadata that should never have shipped.
 | `oo-ratchet` | [python-oo-ratchet](https://github.com/punt-labs/python-oo-ratchet) | Quality ratchets for Python packages: set up, check, advise and improve toward a goal |
 | `prfaq` | [prfaq](https://github.com/punt-labs/prfaq) | Amazon Working Backwards PR/FAQ process with LaTeX output |
 | `punt` | [punt-kit](https://github.com/punt-labs/punt-kit) | Standards enforcement and reconciliation |
+| `punt-panel` | [punt-panel](https://github.com/punt-labs/punt-panel) | One sidebar for Punt Labs tools in Claude Code |
+| `punt-panel-biff` | [punt-panel](https://github.com/punt-labs/punt-panel) | Biff's section of the sidebar |
+| `punt-panel-lux` | [punt-panel](https://github.com/punt-labs/punt-panel) | Lux's section of the sidebar |
+| `punt-panel-vox` | [punt-panel](https://github.com/punt-labs/punt-panel) | Vox's section of the sidebar |
 | `quarry` | [quarry](https://github.com/punt-labs/quarry) | Local semantic search with automagic knowledge capture |
 | `vox` | [vox](https://github.com/punt-labs/vox) | Voice for your AI coding assistant (`/unmute`, `/speak`, `/recap`, `/vibe`) |
 | `z-spec` | [z-spec](https://github.com/punt-labs/z-spec) | Formal Z specifications --- generate, type-check, animate, and derive test cases |

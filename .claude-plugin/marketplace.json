@@ -226,6 +226,90 @@
         "architecture",
         "coupling"
       ]
+    },
+    {
+      "name": "punt-panel",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/punt-labs/punt-panel.git",
+        "path": "plugin",
+        "ref": "v0.1.0"
+      },
+      "description": "One sidebar for every Punt Labs tool in Claude Code, with a one-line bar when there is no room for it",
+      "version": "0.1.0",
+      "author": {
+        "name": "Punt Labs",
+        "email": "hello@punt-labs.com"
+      },
+      "keywords": [
+        "sidebar",
+        "panel",
+        "status",
+        "tui"
+      ]
+    },
+    {
+      "name": "punt-panel-biff",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/punt-labs/punt-panel.git",
+        "path": "providers/biff",
+        "ref": "v0.1.0"
+      },
+      "description": "Shows this session's Biff mail and presence in punt-panel",
+      "version": "0.1.0",
+      "author": {
+        "name": "Punt Labs",
+        "email": "hello@punt-labs.com"
+      },
+      "keywords": [
+        "sidebar",
+        "panel",
+        "biff",
+        "messaging"
+      ]
+    },
+    {
+      "name": "punt-panel-lux",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/punt-labs/punt-panel.git",
+        "path": "providers/lux",
+        "ref": "v0.1.0"
+      },
+      "description": "Shows the Lux display's state in punt-panel",
+      "version": "0.1.0",
+      "author": {
+        "name": "Punt Labs",
+        "email": "hello@punt-labs.com"
+      },
+      "keywords": [
+        "sidebar",
+        "panel",
+        "lux",
+        "display"
+      ]
+    },
+    {
+      "name": "punt-panel-vox",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/punt-labs/punt-panel.git",
+        "path": "providers/vox",
+        "ref": "v0.1.0"
+      },
+      "description": "Shows Vox's voice and music in punt-panel",
+      "version": "0.1.0",
+      "author": {
+        "name": "Punt Labs",
+        "email": "hello@punt-labs.com"
+      },
+      "keywords": [
+        "sidebar",
+        "panel",
+        "vox",
+        "voice"
+      ]
     }
   ]
 }
