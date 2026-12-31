@@ -233,10 +233,10 @@
         "source": "git-subdir",
         "url": "https://github.com/punt-labs/punt-panel.git",
         "path": "plugin",
-        "ref": "v0.1.0"
+        "ref": "v0.2.0"
       },
       "description": "One sidebar for every Punt Labs tool in Claude Code, with a one-line bar when there is no room for it",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "author": {
         "name": "Punt Labs",
         "email": "hello@punt-labs.com"
@@ -254,10 +254,10 @@
         "source": "git-subdir",
         "url": "https://github.com/punt-labs/punt-panel.git",
         "path": "providers/biff",
-        "ref": "v0.1.0"
+        "ref": "v0.2.0"
       },
       "description": "Shows this session's Biff mail and presence in punt-panel",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "author": {
         "name": "Punt Labs",
         "email": "hello@punt-labs.com"
@@ -275,10 +275,10 @@
         "source": "git-subdir",
         "url": "https://github.com/punt-labs/punt-panel.git",
         "path": "providers/lux",
-        "ref": "v0.1.0"
+        "ref": "v0.2.0"
       },
       "description": "Shows the Lux display's state in punt-panel",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "author": {
         "name": "Punt Labs",
         "email": "hello@punt-labs.com"
@@ -291,15 +291,36 @@
       ]
     },
     {
+      "name": "punt-panel-quarry",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/punt-labs/punt-panel.git",
+        "path": "providers/quarry",
+        "ref": "v0.2.0"
+      },
+      "description": "Turns Quarry on or off and shows what it has indexed, in punt-panel",
+      "version": "0.2.0",
+      "author": {
+        "name": "Punt Labs",
+        "email": "hello@punt-labs.com"
+      },
+      "keywords": [
+        "sidebar",
+        "panel",
+        "quarry",
+        "search"
+      ]
+    },
+    {
       "name": "punt-panel-vox",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/punt-labs/punt-panel.git",
         "path": "providers/vox",
-        "ref": "v0.1.0"
+        "ref": "v0.2.0"
       },
       "description": "Shows Vox's voice and music in punt-panel",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "author": {
         "name": "Punt Labs",
         "email": "hello@punt-labs.com"

@@ -134,6 +134,7 @@ it is internal team metadata that should never have shipped.
 | `punt-panel` | [punt-panel](https://github.com/punt-labs/punt-panel) | One sidebar for Punt Labs tools in Claude Code |
 | `punt-panel-biff` | [punt-panel](https://github.com/punt-labs/punt-panel) | Biff's section of the sidebar |
 | `punt-panel-lux` | [punt-panel](https://github.com/punt-labs/punt-panel) | Lux's section of the sidebar |
+| `punt-panel-quarry` | [punt-panel](https://github.com/punt-labs/punt-panel) | Quarry's section of the sidebar |
 | `punt-panel-vox` | [punt-panel](https://github.com/punt-labs/punt-panel) | Vox's section of the sidebar |
 | `quarry` | [quarry](https://github.com/punt-labs/quarry) | Local semantic search with automagic knowledge capture |
 | `vox` | [vox](https://github.com/punt-labs/vox) | Voice for your AI coding assistant (`/unmute`, `/speak`, `/recap`, `/vibe`) |
